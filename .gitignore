@@ -1,0 +1,14 @@
+# Restricted data and generated analysis products
+/data/
+/outputs/
+
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Tool and platform artefacts
+.pytest_cache/
+.mypy_cache/
+.DS_Store
